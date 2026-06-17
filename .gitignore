@@ -1,38 +1,34 @@
 # Keycloak distribution (full server, hundreds of MB)
 apps/keycloak-26.6.2/
 
-# Build artifacts
-apps/ng-fields-api/target/
-apps/ng-fields-api/native/
-apps/ng-fields-api/*.jar
+# Old backend structure (replaced by apps/ng-fields/)
+apps/ng-fields-api/
 
-# Maven wrapper cache
-apps/ng-fields-api/.mvn/wrapper/maven-wrapper.jar
-apps/ng-fields-api/wrapper/
+# Backend — Multi-module Spring Boot
+apps/ng-fields/*/target/
+apps/ng-fields/*/target/*
+apps/ng-fields/.mvn/wrapper/maven-wrapper.jar
+apps/ng-fields/wrapper/
 
-# IDE
-apps/ng-fields-api/.idea/
-*.iml
-.vscode/
+# Frontend — Angular
+apps/ng-fields-web/node_modules/
+apps/ng-fields-web/dist/
+apps/ng-fields-web/.angular/
 
-# Temp / cache
-apps/ng-fields-api/.tmp/
-apps/ng-fields-api/caches/
-apps/ng-fields-api/daemon/
-apps/ng-fields-api/logs/
-
-# Flutter build
+# Flutter
 apps/mobile/build/
 apps/mobile/.dart_tool/
 apps/mobile/.packages
 apps/mobile/.pub/
 
-# Logs
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs & archives
 *.log
 *.log.*
-apps/ng-fields-api/*.log.err
-
-# Archives
 *.zip
 *.gz
 *.tar

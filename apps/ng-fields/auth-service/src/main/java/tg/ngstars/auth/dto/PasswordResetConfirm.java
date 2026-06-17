@@ -1,0 +1,3 @@
+package tg.ngstars.auth.dto;
+import jakarta.validation.constraints.*;
+public record PasswordResetConfirm(@NotBlank String token, @NotBlank @Size(min = 8) String newPassword) {}

@@ -1,0 +1,11 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/ng-fields
+          audiences: ng-fields-backend
+
+logging:
+  level:
+    tg.ngstars: DEBUG

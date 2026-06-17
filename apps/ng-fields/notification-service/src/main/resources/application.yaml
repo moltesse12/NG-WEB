@@ -1,0 +1,21 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: notification-service
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/ng-fields
+          audiences: ng-fields-backend
+
+resend:
+  api-key: ${RESEND_API_KEY:test_api_key}
+  from-email: noreply@ng-fields.com
+
+logging:
+  level:
+    tg.ngstars: DEBUG
+    com.resend: DEBUG

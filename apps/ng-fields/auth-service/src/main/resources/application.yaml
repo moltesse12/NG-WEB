@@ -1,0 +1,40 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ngfields
+    username: postgres
+    password: Pg_ng-fields1234
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        default_schema: auth
+  flyway:
+    enabled: true
+    schemas: auth, audit
+    default-schema: auth
+    locations: classpath:db/migration
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/ng-fields
+          audiences: ng-fields-backend
+
+keycloak:
+  admin:
+    server-url: http://localhost:8080
+    realm: ng-fields
+    username: admin
+    password: admin
+    client-id: admin-cli
+
+logging:
+  level:
+    tg.ngstars: DEBUG

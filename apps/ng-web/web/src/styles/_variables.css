@@ -1,0 +1,36 @@
+:root {
+  /* Couleurs NG-STARs */
+  --color-spaceblue: #154963;
+  --color-spaceblue-light: #1a5f80;
+  --color-spaceblue-dark: #0e3347;
+  --color-auroraglow: #9AC57B;
+  --color-auroraglow-light: #b3d49a;
+  --color-auroraglow-dark: #7aaa5a;
+  --color-light: #C6DFE9;
+  --color-dark: #080F15;
+
+  /* Sidebar */
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 64px;
+
+  /* Transitions */
+  --transition-speed: 200ms;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+  --card-bg: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #080F15;
+  --bg-secondary: #0d1b26;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --border-color: #1e3a4a;
+  --card-bg: #0d1b26;
+}
